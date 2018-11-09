@@ -23,14 +23,20 @@ https://dev.mysql.com/downloads/workbench/
 ```
 $ git clone https://github.com/takashi0602/uehonmachiya.git
 $ cd uehonmachiya
+$ cp .env.example .env
 $ composer require laravel/homestead --dev
+```
 
 Mac
+```
 $ php vendor/bin/homestead make
+```
 
 Windows
+```
 $ vendor\\\bin\\\homestead make
-
+```
+```
 $ vagrant up
 $ vagrant ssh
 ```
