@@ -24,6 +24,7 @@ https://dev.mysql.com/downloads/workbench/
 $ git clone https://github.com/takashi0602/uehonmachiya.git
 $ cd uehonmachiya
 $ cp .env.example .env
+$ php artisan key:generate
 $ composer require laravel/homestead --dev
 ```
 
